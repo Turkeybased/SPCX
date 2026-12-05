@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T10:43:33+00:00",
-  "as_of": "2026-12-03",
+  "generated_at": "2026-12-05T02:57:51+00:00",
+  "as_of": "2026-12-04",
   "market_timezone": "America/New_York",
   "session_policy": "Completed sessions only; 15-minute publication buffer after close.",
   "offer_price_usd": 135.0,
@@ -978,11 +978,19 @@
         "high": 140.76,
         "low": 137.71,
         "close": 138.74,
-        "volume": 68495000
+        "volume": 68760800
+      },
+      {
+        "date": "2026-12-04",
+        "open": 136.11,
+        "high": 137.68,
+        "low": 130.69,
+        "close": 132.01,
+        "volume": 71082300
       }
     ],
-    "last_close": 138.74,
-    "last_close_date": "2026-12-03"
+    "last_close": 132.01,
+    "last_close_date": "2026-12-04"
   },
   "benchmarks": {
     "SPY": {
@@ -1958,11 +1966,19 @@
           "high": 740.74,
           "low": 732.98,
           "close": 739.18,
-          "volume": 36654300
+          "volume": 36769500
+        },
+        {
+          "date": "2026-12-04",
+          "open": 734.11,
+          "high": 736.2,
+          "low": 725.67,
+          "close": 728.08,
+          "volume": 53833000
         }
       ],
-      "last_close": 739.18,
-      "last_close_date": "2026-12-03"
+      "last_close": 728.08,
+      "last_close_date": "2026-12-04"
     },
     "QQQ": {
       "ticker": "QQQ",
@@ -2937,11 +2953,19 @@
           "high": 675.47,
           "low": 663.42,
           "close": 672.16,
-          "volume": 39451400
+          "volume": 39673300
+        },
+        {
+          "date": "2026-12-04",
+          "open": 660.76,
+          "high": 663.93,
+          "low": 652.06,
+          "close": 654.41,
+          "volume": 53018200
         }
       ],
-      "last_close": 672.16,
-      "last_close_date": "2026-12-03"
+      "last_close": 654.41,
+      "last_close_date": "2026-12-04"
     }
   }
 }
