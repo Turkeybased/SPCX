@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:57:44+00:00",
+  "generated_at": "2026-12-08T07:10:46+00:00",
   "companies": [
     {
       "name": "Anthropic",
@@ -38,14 +38,14 @@
           "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
         }
       ],
-      "checked_at": "2026-12-05T02:57:44+00:00"
+      "checked_at": "2026-12-08T07:10:46+00:00"
     },
     {
       "name": "OpenAI",
       "confidential_s1_filed": "2026-06-08",
       "public_s1": null,
       "status": "No public S-1 found; confidential submission previously reported",
-      "checked_at": "2026-12-05T02:57:44+00:00"
+      "checked_at": "2026-12-08T07:10:46+00:00"
     },
     {
       "name": "SpaceX",
@@ -69,11 +69,11 @@
         {
           "form": "S-1",
           "filing_date": "2026-05-20",
-          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm"
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/exfilingfees.htm"
         }
       ],
       "status": "424B4 FILED (priced)",
-      "checked_at": "2026-12-05T02:57:44+00:00"
+      "checked_at": "2026-12-08T07:10:46+00:00"
     }
   ]
 }
