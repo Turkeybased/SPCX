@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:32:52+00:00",
+  "generated_at": "2026-12-17T01:51:02+00:00",
   "source": "yfinance (Yahoo Finance) daily closes",
   "tickers_requested": [
     "1288.HK",
@@ -35,11 +35,11 @@
       "first_open": 3.25,
       "first_close": 3.27,
       "close_plus_365": 4.06,
-      "last_close": 6.405,
-      "last_close_date": "2026-12-16",
+      "last_close": 6.38,
+      "last_close_date": "2026-12-17",
       "day1_return_pct": 0.62,
       "one_yr_return_pct": 24.16,
-      "return_to_date_pct": 95.87,
+      "return_to_date_pct": 95.11,
       "status": "ok"
     },
     "1299.HK": {
@@ -48,11 +48,11 @@
       "first_open": 23.15,
       "first_close": 23.05,
       "close_plus_365": 24.1,
-      "last_close": 68.75,
-      "last_close_date": "2026-12-16",
+      "last_close": 68.3,
+      "last_close_date": "2026-12-17",
       "day1_return_pct": -0.43,
       "one_yr_return_pct": 4.56,
-      "return_to_date_pct": 198.26,
+      "return_to_date_pct": 196.31,
       "status": "ok"
     },
     "1398.HK": {
@@ -61,11 +61,11 @@
       "first_open": 3.532,
       "first_close": 3.4535,
       "close_plus_365": 7.1228,
-      "last_close": 7.545,
-      "last_close_date": "2026-12-16",
+      "last_close": 7.465,
+      "last_close_date": "2026-12-17",
       "day1_return_pct": -2.22,
       "one_yr_return_pct": 106.25,
-      "return_to_date_pct": 118.47,
+      "return_to_date_pct": 116.16,
       "status": "ok"
     },
     "2222.SR": {
@@ -74,11 +74,11 @@
       "first_open": 29.0909,
       "first_close": 29.0909,
       "close_plus_365": 29.3388,
-      "last_close": 25.88,
-      "last_close_date": "2026-12-16",
+      "last_close": 26.1,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": 0.0,
       "one_yr_return_pct": 0.85,
-      "return_to_date_pct": -11.04,
+      "return_to_date_pct": -10.28,
       "status": "ok"
     },
     "9434.T": {
@@ -87,11 +87,11 @@
       "first_open": 146.3,
       "first_close": 128.2,
       "close_plus_365": 143.55,
-      "last_close": 241.0,
-      "last_close_date": "2026-12-16",
+      "last_close": 240.9,
+      "last_close_date": "2026-12-17",
       "day1_return_pct": -12.37,
       "one_yr_return_pct": 11.97,
-      "return_to_date_pct": 87.99,
+      "return_to_date_pct": 87.91,
       "status": "ok"
     },
     "ABNB": {
@@ -100,11 +100,11 @@
       "first_open": 146.0,
       "first_close": 144.71,
       "close_plus_365": 180.42,
-      "last_close": 185.78,
-      "last_close_date": "2026-12-14",
+      "last_close": 180.12,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": -0.88,
       "one_yr_return_pct": 24.68,
-      "return_to_date_pct": 28.38,
+      "return_to_date_pct": 24.47,
       "status": "ok"
     },
     "ARM": {
@@ -113,11 +113,11 @@
       "first_open": 56.1,
       "first_close": 63.59,
       "close_plus_365": 147.37,
-      "last_close": 151.9,
-      "last_close_date": "2026-12-14",
+      "last_close": 156.44,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": 13.35,
       "one_yr_return_pct": 131.75,
-      "return_to_date_pct": 138.87,
+      "return_to_date_pct": 146.01,
       "status": "ok"
     },
     "BABA": {
@@ -126,11 +126,11 @@
       "first_open": 92.7,
       "first_close": 93.89,
       "close_plus_365": 63.9,
-      "last_close": 85.35,
-      "last_close_date": "2026-12-14",
+      "last_close": 82.9,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": 1.28,
       "one_yr_return_pct": -31.94,
-      "return_to_date_pct": -9.1,
+      "return_to_date_pct": -11.71,
       "status": "ok"
     },
     "CBRS": {
@@ -139,11 +139,11 @@
       "first_open": 350.0,
       "first_close": 311.07,
       "close_plus_365": null,
-      "last_close": 102.03,
-      "last_close_date": "2026-12-14",
+      "last_close": 108.97,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": -11.12,
       "one_yr_return_pct": null,
-      "return_to_date_pct": -67.2,
+      "return_to_date_pct": -64.97,
       "status": "ok"
     },
     "COIN": {
@@ -152,11 +152,11 @@
       "first_open": 381.0,
       "first_close": 328.28,
       "close_plus_365": 147.29,
-      "last_close": 94.69,
-      "last_close_date": "2026-12-14",
+      "last_close": 90.3,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": -13.84,
       "one_yr_return_pct": -55.13,
-      "return_to_date_pct": -71.16,
+      "return_to_date_pct": -72.49,
       "status": "ok"
     },
     "CRCL": {
@@ -165,11 +165,11 @@
       "first_open": 69.0,
       "first_close": 83.23,
       "close_plus_365": 80.28,
-      "last_close": 43.35,
-      "last_close_date": "2026-12-14",
+      "last_close": 40.77,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": 20.62,
       "one_yr_return_pct": -3.54,
-      "return_to_date_pct": -47.92,
+      "return_to_date_pct": -51.02,
       "status": "ok"
     },
     "CRWV": {
@@ -178,11 +178,11 @@
       "first_open": 39.0,
       "first_close": 40.0,
       "close_plus_365": 69.15,
-      "last_close": 39.55,
-      "last_close_date": "2026-12-14",
+      "last_close": 41.24,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": 2.56,
       "one_yr_return_pct": 72.88,
-      "return_to_date_pct": -1.13,
+      "return_to_date_pct": 3.1,
       "status": "ok"
     },
     "FIG": {
@@ -191,11 +191,11 @@
       "first_open": 85.0,
       "first_close": 115.5,
       "close_plus_365": 24.32,
-      "last_close": 15.04,
-      "last_close_date": "2026-12-14",
+      "last_close": 14.6,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": 35.88,
       "one_yr_return_pct": -78.94,
-      "return_to_date_pct": -86.98,
+      "return_to_date_pct": -87.36,
       "status": "ok"
     },
     "GM": {
@@ -204,11 +204,11 @@
       "first_open": 35.0,
       "first_close": 34.19,
       "close_plus_365": 21.68,
-      "last_close": 83.2,
-      "last_close_date": "2026-12-14",
+      "last_close": 80.89,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": -2.31,
       "one_yr_return_pct": -36.59,
-      "return_to_date_pct": 143.35,
+      "return_to_date_pct": 136.59,
       "status": "ok"
     },
     "GOOGL": {
@@ -217,11 +217,11 @@
       "first_open": 2.5025,
       "first_close": 2.511,
       "close_plus_365": 7.007,
-      "last_close": 266.59,
-      "last_close_date": "2026-12-14",
+      "last_close": 262.57,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": 0.34,
       "one_yr_return_pct": 179.05,
-      "return_to_date_pct": 10516.84,
+      "return_to_date_pct": 10356.75,
       "status": "ok"
     },
     "LYFT": {
@@ -230,11 +230,11 @@
       "first_open": 87.33,
       "first_close": 78.29,
       "close_plus_365": 26.92,
-      "last_close": 14.86,
-      "last_close_date": "2026-12-14",
+      "last_close": 14.11,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": -10.35,
       "one_yr_return_pct": -65.62,
-      "return_to_date_pct": -81.02,
+      "return_to_date_pct": -81.98,
       "status": "ok"
     },
     "META": {
@@ -243,11 +243,11 @@
       "first_open": 42.05,
       "first_close": 38.23,
       "close_plus_365": 25.76,
-      "last_close": 659.14,
-      "last_close_date": "2026-12-14",
+      "last_close": 657.72,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": -9.08,
       "one_yr_return_pct": -32.62,
-      "return_to_date_pct": 1624.14,
+      "return_to_date_pct": 1620.43,
       "status": "ok"
     },
     "RDDT": {
@@ -256,11 +256,11 @@
       "first_open": 47.0,
       "first_close": 50.44,
       "close_plus_365": 115.7,
-      "last_close": 94.11,
-      "last_close_date": "2026-12-14",
+      "last_close": 96.06,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": 7.32,
       "one_yr_return_pct": 129.38,
-      "return_to_date_pct": 86.58,
+      "return_to_date_pct": 90.44,
       "status": "ok"
     },
     "RIVN": {
@@ -269,11 +269,11 @@
       "first_open": 106.75,
       "first_close": 100.73,
       "close_plus_365": 32.96,
-      "last_close": 11.92,
-      "last_close_date": "2026-12-14",
+      "last_close": 11.61,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": -5.64,
       "one_yr_return_pct": -67.28,
-      "return_to_date_pct": -88.17,
+      "return_to_date_pct": -88.47,
       "status": "ok"
     },
     "SNAP": {
@@ -282,11 +282,11 @@
       "first_open": 24.0,
       "first_close": 24.48,
       "close_plus_365": 18.01,
-      "last_close": 5.37,
-      "last_close_date": "2026-12-14",
+      "last_close": 5.27,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": 2.0,
       "one_yr_return_pct": -26.43,
-      "return_to_date_pct": -78.06,
+      "return_to_date_pct": -78.47,
       "status": "ok"
     },
     "SNOW": {
@@ -295,11 +295,11 @@
       "first_open": 245.0,
       "first_close": 253.93,
       "close_plus_365": 323.52,
-      "last_close": 278.1,
-      "last_close_date": "2026-12-14",
+      "last_close": 281.93,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": 3.64,
       "one_yr_return_pct": 27.41,
-      "return_to_date_pct": 9.52,
+      "return_to_date_pct": 11.03,
       "status": "ok"
     },
     "SPCX": {
@@ -310,13 +310,13 @@
       "first_trade_date": "2026-06-12",
       "first_open": 150.0,
       "first_close": 160.95,
-      "last_close": 146.95,
-      "last_close_date": "2026-12-14",
+      "last_close": 149.25,
+      "last_close_date": "2026-12-15",
       "close_plus_365": null,
       "one_yr_return_pct": null,
       "day1_return_pct": 7.3,
-      "return_to_date_pct": -8.6984,
-      "refreshed_at": "2026-12-16T09:32:52+00:00",
+      "return_to_date_pct": -7.2693,
+      "refreshed_at": "2026-12-17T01:51:03+00:00",
       "series": [
         {
           "date": "2026-06-12",
@@ -1341,6 +1341,14 @@
           "low": 143.79,
           "close": 146.95,
           "volume": 109501600
+        },
+        {
+          "date": "2026-12-15",
+          "open": 146.98,
+          "high": 150.38,
+          "low": 145.8,
+          "close": 149.25,
+          "volume": 105866200
         }
       ]
     },
@@ -1350,11 +1358,11 @@
       "first_open": 42.0,
       "first_close": 41.57,
       "close_plus_365": 31.64,
-      "last_close": 60.23,
-      "last_close_date": "2026-12-14",
+      "last_close": 57.61,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": -1.02,
       "one_yr_return_pct": -23.89,
-      "return_to_date_pct": 44.89,
+      "return_to_date_pct": 38.59,
       "status": "ok"
     },
     "V": {
@@ -1363,14 +1371,14 @@
       "first_open": 14.875,
       "first_close": 14.125,
       "close_plus_365": 13.1725,
-      "last_close": 428.69,
-      "last_close_date": "2026-12-14",
+      "last_close": 417.06,
+      "last_close_date": "2026-12-15",
       "day1_return_pct": -5.04,
       "one_yr_return_pct": -6.74,
-      "return_to_date_pct": 2934.97,
+      "return_to_date_pct": 2852.64,
       "status": "ok"
     }
   },
-  "spacex_refreshed_at": "2026-12-16T09:32:52+00:00",
+  "spacex_refreshed_at": "2026-12-17T01:51:03+00:00",
   "refresh_scope_note": "SPCX refreshed independently; other ticker snapshots retain their original dates."
 }
