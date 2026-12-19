@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T00:51:06+00:00",
-  "as_of": "2026-12-17",
+  "generated_at": "2026-12-19T00:45:59+00:00",
+  "as_of": "2026-12-18",
   "market_timezone": "America/New_York",
   "session_policy": "Completed sessions only; 15-minute publication buffer after close.",
   "offer_price_usd": 135.0,
@@ -1054,15 +1054,23 @@
       },
       {
         "date": "2026-12-17",
-        "open": 148.555,
+        "open": 148.56,
         "high": 152.71,
         "low": 145.71,
         "close": 152.41,
-        "volume": 113316502
+        "volume": 114047000
+      },
+      {
+        "date": "2026-12-18",
+        "open": 151.46,
+        "high": 155.2,
+        "low": 148.48,
+        "close": 154.0,
+        "volume": 383203092
       }
     ],
-    "last_close": 152.41,
-    "last_close_date": "2026-12-17"
+    "last_close": 154.0,
+    "last_close_date": "2026-12-18"
   },
   "benchmarks": {
     "SPY": {
@@ -2116,13 +2124,21 @@
           "date": "2026-12-17",
           "open": 704.91,
           "high": 719.24,
-          "low": 704.87,
+          "low": 704.86,
           "close": 719.14,
-          "volume": 74581650
+          "volume": 76297100
+        },
+        {
+          "date": "2026-12-18",
+          "open": 716.97,
+          "high": 728.45,
+          "low": 714.7,
+          "close": 727.39,
+          "volume": 99914002
         }
       ],
-      "last_close": 719.14,
-      "last_close_date": "2026-12-17"
+      "last_close": 727.39,
+      "last_close_date": "2026-12-18"
     },
     "QQQ": {
       "ticker": "QQQ",
@@ -3173,15 +3189,23 @@
         },
         {
           "date": "2026-12-17",
-          "open": 650.732,
+          "open": 650.66,
           "high": 667.68,
           "low": 650.19,
           "close": 667.39,
-          "volume": 58032734
+          "volume": 60190600
+        },
+        {
+          "date": "2026-12-18",
+          "open": 664.88,
+          "high": 677.9,
+          "low": 663.335,
+          "close": 677.9,
+          "volume": 62632139
         }
       ],
-      "last_close": 667.39,
-      "last_close_date": "2026-12-17"
+      "last_close": 677.9,
+      "last_close_date": "2026-12-18"
     }
   }
 }
