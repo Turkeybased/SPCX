@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T00:45:59+00:00",
-  "as_of": "2026-12-18",
+  "generated_at": "2026-12-22T02:46:49+00:00",
+  "as_of": "2026-12-21",
   "market_timezone": "America/New_York",
   "session_policy": "Completed sessions only; 15-minute publication buffer after close.",
   "offer_price_usd": 135.0,
@@ -1062,15 +1062,23 @@
       },
       {
         "date": "2026-12-18",
-        "open": 151.46,
-        "high": 155.2,
+        "open": 151.58,
+        "high": 156.97,
         "low": 148.48,
         "close": 154.0,
-        "volume": 383203092
+        "volume": 383868900
+      },
+      {
+        "date": "2026-12-21",
+        "open": 154.92,
+        "high": 156.76,
+        "low": 150.83,
+        "close": 151.77,
+        "volume": 96906700
       }
     ],
-    "last_close": 154.0,
-    "last_close_date": "2026-12-18"
+    "last_close": 151.77,
+    "last_close_date": "2026-12-21"
   },
   "benchmarks": {
     "SPY": {
@@ -2132,13 +2140,21 @@
           "date": "2026-12-18",
           "open": 716.97,
           "high": 728.45,
-          "low": 714.7,
+          "low": 714.69,
           "close": 727.39,
-          "volume": 99914002
+          "volume": 101761000
+        },
+        {
+          "date": "2026-12-21",
+          "open": 731.34,
+          "high": 733.45,
+          "low": 728.35,
+          "close": 731.48,
+          "volume": 49893600
         }
       ],
-      "last_close": 727.39,
-      "last_close_date": "2026-12-18"
+      "last_close": 731.48,
+      "last_close_date": "2026-12-21"
     },
     "QQQ": {
       "ticker": "QQQ",
@@ -3198,14 +3214,22 @@
         {
           "date": "2026-12-18",
           "open": 664.88,
-          "high": 677.9,
-          "low": 663.335,
+          "high": 678.0,
+          "low": 663.33,
           "close": 677.9,
-          "volume": 62632139
+          "volume": 64389000
+        },
+        {
+          "date": "2026-12-21",
+          "open": 679.91,
+          "high": 681.6,
+          "low": 672.93,
+          "close": 677.99,
+          "volume": 43504100
         }
       ],
-      "last_close": 677.9,
-      "last_close_date": "2026-12-18"
+      "last_close": 677.99,
+      "last_close_date": "2026-12-21"
     }
   }
 }
