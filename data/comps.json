@@ -161,9 +161,9 @@
       "as_of": "2026-06-10",
       "one_yr_return_pct": 0.85,
       "day1_return_pct": 0.0,
-      "return_to_date_pct": -10.35,
-      "last_price": 26.08,
-      "last_price_as_of": "2026-12-27",
+      "return_to_date_pct": -10.07,
+      "last_price": 26.16,
+      "last_price_as_of": "2026-12-28",
       "verified": true
     },
     {
@@ -179,9 +179,9 @@
       "as_of": "2026-06-10",
       "one_yr_return_pct": 24.16,
       "day1_return_pct": 0.62,
-      "return_to_date_pct": 113.3,
-      "last_price": 6.975,
-      "last_price_as_of": "2026-12-29",
+      "return_to_date_pct": 114.53,
+      "last_price": 7.015,
+      "last_price_as_of": "2026-12-30",
       "verified": true
     },
     {
@@ -196,9 +196,9 @@
       "as_of": "2026-06-10",
       "one_yr_return_pct": 106.25,
       "day1_return_pct": -2.22,
-      "return_to_date_pct": 131.22,
-      "last_price": 7.985,
-      "last_price_as_of": "2026-12-29",
+      "return_to_date_pct": 132.37,
+      "last_price": 8.025,
+      "last_price_as_of": "2026-12-30",
       "verified": true
     },
     {
@@ -231,9 +231,9 @@
       "as_of": "2026-06-10",
       "one_yr_return_pct": 11.97,
       "day1_return_pct": -12.37,
-      "return_to_date_pct": 96.65,
-      "last_price": 252.1,
-      "last_price_as_of": "2026-12-29",
+      "return_to_date_pct": 100.39,
+      "last_price": 256.9,
+      "last_price_as_of": "2026-12-30",
       "verified": true
     },
     {
@@ -297,9 +297,9 @@
       "as_of": "2026-06-10",
       "one_yr_return_pct": 4.56,
       "day1_return_pct": -0.43,
-      "return_to_date_pct": 218.87,
-      "last_price": 73.5,
-      "last_price_as_of": "2026-12-29",
+      "return_to_date_pct": 219.09,
+      "last_price": 73.55,
+      "last_price_as_of": "2026-12-30",
       "verified": true
     },
     {
