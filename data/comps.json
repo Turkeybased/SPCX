@@ -79,13 +79,13 @@
       "cik": "1181412",
       "day1_return_pct": 19.2222,
       "one_yr_return_pct": null,
-      "return_to_date_pct": 14.4222,
+      "return_to_date_pct": 14.4444,
       "verified": true,
       "source_url": "https://www.fidelity.com/bin-public/600_Fidelity_Institutional/fidelityinstitutional/Application/AP154833/documents/clients/SPCXLV/SPCXLVred.pdf",
       "conflict_note": "(#2 RESOLVED) Musk voting = 82.4% per S-1/A#2; '79%' unsourced, BitMEX '85%' uncorroborated. (#3 RESOLVED) Dec 2025 tender = $421/sh at ~$800B (Reuters/Bloomberg/Fortune). (#4) Starlink $4.4B op profit vs $7.2B segment EBITDA are different metrics - do not conflate. (OPEN) Order book: ~2x (Bloomberg TV) vs 3.5-4x (Reuters) oversubscription.",
       "as_of": "2026-06-10",
-      "last_price": 154.47,
-      "last_price_as_of": "2026-12-28",
+      "last_price": 154.5,
+      "last_price_as_of": "2026-12-29",
       "status_src": "https://www.npr.org/2026/06/11/nx-s1-5853199/spacex-ipo-price-elon-musk"
     },
     {
@@ -161,9 +161,9 @@
       "as_of": "2026-06-10",
       "one_yr_return_pct": 0.85,
       "day1_return_pct": 0.0,
-      "return_to_date_pct": -10.07,
-      "last_price": 26.16,
-      "last_price_as_of": "2026-12-28",
+      "return_to_date_pct": -9.8,
+      "last_price": 26.24,
+      "last_price_as_of": "2026-12-29",
       "verified": true
     },
     {
@@ -179,9 +179,9 @@
       "as_of": "2026-06-10",
       "one_yr_return_pct": 24.16,
       "day1_return_pct": 0.62,
-      "return_to_date_pct": 114.53,
-      "last_price": 7.015,
-      "last_price_as_of": "2026-12-30",
+      "return_to_date_pct": 117.74,
+      "last_price": 7.12,
+      "last_price_as_of": "2026-12-31",
       "verified": true
     },
     {
@@ -196,9 +196,9 @@
       "as_of": "2026-06-10",
       "one_yr_return_pct": 106.25,
       "day1_return_pct": -2.22,
-      "return_to_date_pct": 132.37,
-      "last_price": 8.025,
-      "last_price_as_of": "2026-12-30",
+      "return_to_date_pct": 134.26,
+      "last_price": 8.09,
+      "last_price_as_of": "2026-12-31",
       "verified": true
     },
     {
@@ -214,9 +214,9 @@
       "as_of": "2026-06-10",
       "one_yr_return_pct": -31.94,
       "day1_return_pct": 1.28,
-      "return_to_date_pct": -11.32,
-      "last_price": 83.26,
-      "last_price_as_of": "2026-12-28",
+      "return_to_date_pct": -13.0,
+      "last_price": 81.68,
+      "last_price_as_of": "2026-12-29",
       "verified": true
     },
     {
@@ -231,8 +231,8 @@
       "as_of": "2026-06-10",
       "one_yr_return_pct": 11.97,
       "day1_return_pct": -12.37,
-      "return_to_date_pct": 100.39,
-      "last_price": 256.9,
+      "return_to_date_pct": 101.33,
+      "last_price": 258.1,
       "last_price_as_of": "2026-12-30",
       "verified": true
     },
@@ -261,9 +261,9 @@
       "as_of": "2026-06-10",
       "one_yr_return_pct": -36.59,
       "day1_return_pct": -2.31,
-      "return_to_date_pct": 165.66,
-      "last_price": 90.83,
-      "last_price_as_of": "2026-12-28",
+      "return_to_date_pct": 165.05,
+      "last_price": 90.62,
+      "last_price_as_of": "2026-12-29",
       "verified": true
     },
     {
@@ -279,9 +279,9 @@
       "as_of": "2026-06-10",
       "one_yr_return_pct": -6.74,
       "day1_return_pct": -5.04,
-      "return_to_date_pct": 3065.17,
-      "last_price": 447.08,
-      "last_price_as_of": "2026-12-28",
+      "return_to_date_pct": 3063.82,
+      "last_price": 446.89,
+      "last_price_as_of": "2026-12-29",
       "verified": true
     },
     {
@@ -297,9 +297,9 @@
       "as_of": "2026-06-10",
       "one_yr_return_pct": 4.56,
       "day1_return_pct": -0.43,
-      "return_to_date_pct": 219.09,
-      "last_price": 73.55,
-      "last_price_as_of": "2026-12-30",
+      "return_to_date_pct": 218.44,
+      "last_price": 73.4,
+      "last_price_as_of": "2026-12-31",
       "verified": true
     },
     {
@@ -314,9 +314,9 @@
       "as_of": "2026-06-10",
       "one_yr_return_pct": -32.62,
       "day1_return_pct": -9.08,
-      "return_to_date_pct": 1807.17,
-      "last_price": 729.11,
-      "last_price_as_of": "2026-12-28",
+      "return_to_date_pct": 1788.75,
+      "last_price": 722.07,
+      "last_price_as_of": "2026-12-29",
       "verified": true
     }
   ],
@@ -341,9 +341,9 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504143377/d424b4.htm",
       "conflict_note": null,
       "as_of": "2026-06-10",
-      "return_to_date_pct": 13554.59,
-      "last_price": 290.16,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": 13337.65,
+      "last_price": 285.55,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Facebook",
@@ -365,9 +365,9 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312512240111/d287954d424b4.htm",
       "conflict_note": null,
       "as_of": "2026-06-10",
-      "return_to_date_pct": 1818.71,
-      "last_price": 729.11,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": 1800.18,
+      "last_price": 722.07,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Alibaba",
@@ -390,9 +390,9 @@
       "conflict_note": "+365d return: -13.3% (WP-4 CSV, price 58.97) vs -6.0% (yfinance close on/after IPO+365d, 2015-09-21). Likely different anniversary-date convention. Not averaged; CSV figure shown.",
       "as_of": "2026-06-10",
       "one_yr_quarantined": true,
-      "return_to_date_pct": 22.44,
-      "last_price": 83.26,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": 20.12,
+      "last_price": 81.68,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Visa",
@@ -415,9 +415,9 @@
       "conflict_note": "+365d return: +45.5% (WP-4 CSV, price 16.00) vs +19.8% (yfinance split-adj close ~13.2 on 2009-03-19). CSV +365d price looks like a later-2009 date - probable WP-4 data error. Not averaged; CSV figure shown pending re-research.",
       "as_of": "2026-06-10",
       "one_yr_quarantined": true,
-      "return_to_date_pct": 3964.36,
-      "last_price": 447.08,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": 3962.64,
+      "last_price": 446.89,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Snap",
@@ -440,9 +440,9 @@
       "conflict_note": "+365d return: -6.6% (WP-4 CSV, price 15.87) vs +5.9% (yfinance close ~18.01 on 2018-03-02). Different date convention suspected. Not averaged; CSV figure shown.",
       "as_of": "2026-06-10",
       "one_yr_quarantined": true,
-      "return_to_date_pct": -66.71,
-      "last_price": 5.66,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": -67.18,
+      "last_price": 5.58,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Lyft",
@@ -464,9 +464,9 @@
       "source_url": "/docs/research/03-research-findings.md",
       "conflict_note": null,
       "as_of": "2026-06-10",
-      "return_to_date_pct": -77.79,
-      "last_price": 15.99,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": -78.26,
+      "last_price": 15.65,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Uber",
@@ -488,9 +488,9 @@
       "source_url": "/docs/research/03-research-findings.md",
       "conflict_note": null,
       "as_of": "2026-06-10",
-      "return_to_date_pct": 35.24,
-      "last_price": 60.86,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": 30.8,
+      "last_price": 58.86,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Snowflake",
@@ -512,9 +512,9 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000162828020013667/snowflake424b4.htm",
       "conflict_note": null,
       "as_of": "2026-06-10",
-      "return_to_date_pct": 151.93,
-      "last_price": 302.31,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": 153.02,
+      "last_price": 303.62,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Airbnb",
@@ -536,9 +536,9 @@
       "source_url": "/docs/research/03-research-findings.md",
       "conflict_note": null,
       "as_of": "2026-06-10",
-      "return_to_date_pct": 168.29,
-      "last_price": 182.44,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": 167.82,
+      "last_price": 182.12,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Coinbase",
@@ -561,9 +561,9 @@
       "conflict_note": "+365d return: -54.9% (WP-4 CSV, price 112.71) vs -41.1% (yfinance close ~147 on 2022-04-14). CSV price matches May-2022 crash levels, not the April anniversary - probable WP-4 data error. Not averaged; CSV figure shown pending re-research.",
       "as_of": "2026-06-10",
       "one_yr_quarantined": true,
-      "return_to_date_pct": -60.77,
-      "last_price": 98.08,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": -61.44,
+      "last_price": 96.4,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Rivian",
@@ -585,9 +585,9 @@
       "source_url": "/docs/research/03-research-findings.md",
       "conflict_note": null,
       "as_of": "2026-06-10",
-      "return_to_date_pct": -83.71,
-      "last_price": 12.71,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": -83.59,
+      "last_price": 12.8,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Arm",
@@ -609,9 +609,9 @@
       "source_url": "/docs/research/03-research-findings.md",
       "conflict_note": null,
       "as_of": "2026-06-10",
-      "return_to_date_pct": 266.9,
-      "last_price": 187.12,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": 252.53,
+      "last_price": 179.79,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Reddit",
@@ -633,9 +633,9 @@
       "source_url": "/docs/research/03-research-findings.md",
       "conflict_note": null,
       "as_of": "2026-06-10",
-      "return_to_date_pct": 229.65,
-      "last_price": 112.08,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": 216.68,
+      "last_price": 107.67,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "CoreWeave",
@@ -658,9 +658,9 @@
       "conflict_note": "(#1) IPO year: Mar 2025 (CNBC, authoritative) vs 'Mar 2026' in two 2026 articles (errors). +365d return: +93.7% (WP-4 CSV, price 77.47) vs +72.9% (yfinance close on/after 2026-03-28). Different date convention suspected. Not averaged; CSV figure shown.",
       "as_of": "2026-06-10",
       "one_yr_quarantined": true,
-      "return_to_date_pct": 44.47,
-      "last_price": 57.79,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": 41.15,
+      "last_price": 56.46,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Circle",
@@ -682,9 +682,9 @@
       "source_url": "/docs/research/03-research-findings.md",
       "conflict_note": null,
       "as_of": "2026-06-10",
-      "return_to_date_pct": 49.29,
-      "last_price": 46.28,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": 45.26,
+      "last_price": 45.03,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Figma",
@@ -706,9 +706,9 @@
       "source_url": "/docs/research/03-research-findings.md",
       "conflict_note": null,
       "as_of": "2026-06-10",
-      "return_to_date_pct": -57.09,
-      "last_price": 14.16,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": -57.24,
+      "last_price": 14.11,
+      "last_price_as_of": "2026-12-29"
     },
     {
       "company": "Cerebras",
@@ -730,9 +730,9 @@
       "source_url": "/docs/research/03-research-findings.md",
       "conflict_note": "Offer price ~$155 is the midpoint of the $150-$160 range; exact final price pending 424B4 (findings v2 sec.7.4).",
       "as_of": "2026-06-10",
-      "return_to_date_pct": -19.65,
-      "last_price": 124.55,
-      "last_price_as_of": "2026-12-28"
+      "return_to_date_pct": -23.25,
+      "last_price": 118.96,
+      "last_price_as_of": "2026-12-29"
     }
   ],
   "cohorts": [
